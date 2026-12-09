@@ -1,6 +1,6 @@
 {
   "version": "2026-1",
-  "actualizado": "2026-11-26",
+  "actualizado": "2026-12-09",
   "categorias": [
     { "id": "entrega-notas", "nombre": "Notas" },
     { "id": "tramites", "nombre": "Trámites y documentos" },
@@ -86,7 +86,8 @@
         "dónde pido duplicado de la boleta extraviada"
       ],
       "respuesta": "Solicite la reposición en la secretaría de su centro educativo, presentando su documento de identidad o el de su responsable. La secretaría le indicará si el trámite tiene costo y en cuánto tiempo se entrega.",
-      "vigencia": "permanente"
+      "vigencia": "permanente",
+      "activa": false
     },
     {
       "id": "tramites-constancia",
@@ -686,11 +687,11 @@
     },
     {
       "id": "notas-pregunta-prueba",
-      "categoria": "entrega-notas",
+      "categoria": "tramites",
       "subtema": "Documentos",
       "prioridad": 4,
       "pregunta": "Pregunta de prueba",
-      "respuesta": "probando123",
+      "respuesta": "prueba123",
       "patrones": [
         "pruebas",
         "prueba",
